@@ -1,4 +1,4 @@
-﻿snapsjots/*.json
+﻿snapshots/*.json
 reports/*.json
 reports/*.html
 .DS_Store
