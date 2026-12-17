@@ -86,3 +86,8 @@ Because this toolkit relies on point-in-time snapshots, an artifact created and 
 ## Disclaimer & Ethical Use
 
 This project was built strictly for educational and defensive security (Blue Team) purposes. Only run the scripts and lab simulations on virtual machines you own or systems where you have explicit authorization.
+
+## 👤 Autor
+
+**Toni Martínez** — *Junior Cybersecurity & Data Analyst |*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tonimartinezmartinez/) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/tmartinezm11)
