@@ -49,7 +49,7 @@ Endpoint-Baseline-Toolkit/
 ## Quick Start (Windows / PowerShell as Administrator)
 
 ```powershell
-git clone [https://github.com/](https://github.com/)<YOUR_USERNAME>/Endpoint-Baseline-Toolkit.git
+git clone [https://github.com/](https://github.com/)tmartinezm11/Endpoint-Baseline-Toolkit.git
 cd Endpoint-Baseline-Toolkit
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
